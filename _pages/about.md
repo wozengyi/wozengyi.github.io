@@ -16,6 +16,7 @@ selected_papers: true
 social: true
 
 honors:
+  - "<strong>SIGIR 2026 Oral Presentation</strong>"
   - "<strong>AAAI 2026 Oral Presentation</strong>"
   - "<strong>KDD 2025 Oral Presentation</strong>"
   - "<strong>WWW 2024 Oral Presentation</strong>"
