@@ -14,7 +14,7 @@ nav_order: 4
   </article>
   <article class="news-page-item">
     <time class="news-page-date">Apr 2026</time>
-    <div class="news-page-copy">One paper accepted to <strong>SIGIR 2026</strong>!</div>
+    <div class="news-page-copy">One paper accepted to <strong>SIGIR 2026</strong> (Oral)!</div>
   </article>
 
   <div class="news-page-year">2025</div>

@@ -1,18 +1,23 @@
 <div class="news">
   {% if site.news != blank %}
     {% assign news_size = site.news | size %}
+    {% assign news = site.news | reverse %}
+    {% assign news_limit = news_size %}
+    {% if include.limit and site.announcements.limit %}
+      {% assign news_limit = site.announcements.limit | at_most: news_size %}
+    {% endif %}
+    {% assign scrollable = false %}
+    {% if include.limit and site.announcements.scrollable and news_limit > 3 %}
+      {% assign scrollable = true %}
+    {% endif %}
     <div
-      class="news-list"
-      {% if include.limit and site.announcements.scrollable and news_size > 3 %}
-        style="max-height: 60vw"
+      class="news-list{% if scrollable %} news-list-scrollable{% endif %}"
+      {% if scrollable %}
+        tabindex="0"
+        role="region"
+        aria-label="{{ page.news_heading | default: 'News' | escape }}"
       {% endif %}
     >
-      {% assign news = site.news | reverse %}
-      {% if include.limit and site.announcements.limit %}
-        {% assign news_limit = site.announcements.limit %}
-      {% else %}
-        {% assign news_limit = news_size %}
-      {% endif %}
       {% for item in news limit: news_limit %}
         <article class="news-item">
           {% if page.lang == 'zh' %}
