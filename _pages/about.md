@@ -2,6 +2,7 @@
 layout: about
 title: Home
 permalink: /
+hero_kicker: VLM Agents · Post-training · Embodied AI · RSI
 subtitle: Joint Ph.D. Student, <a href='https://www.nju.edu.cn/'>Nanjing University</a> &amp; <a href='http://english.ia.cas.cn/'>CASIA</a> · <a href='https://prlab-nju.com/'>PRLab</a>
 hero_summary: I study how post-training helps vision-language agents reason, use tools, and act in the physical world.
 
@@ -48,6 +49,10 @@ Before my Ph.D., I worked as an Algorithm Engineer at **[Baidu](https://www.baid
   <div class="research-area">
     <strong>Embodied AI</strong>
     <span>Physical interaction, manipulation, navigation, embodied reasoning, and autonomous agents that operate in dynamic environments.</span>
+  </div>
+  <div class="research-area">
+    <strong>Recursive Self-Improvement (RSI)</strong>
+    <span>Feedback-driven learning and evaluation for AI agents that improve their own capabilities over successive iterations.</span>
   </div>
 </div>
 

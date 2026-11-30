@@ -1420,7 +1420,7 @@ body.fixed-top-nav .container[role="main"] {
   counter-reset: research-step;
   display: grid;
   gap: 0.92rem;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   margin: 1.15rem 0 1.85rem;
 }
 

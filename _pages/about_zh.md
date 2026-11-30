@@ -3,7 +3,7 @@ layout: about
 title: 中文
 permalink: /zh/
 lang: zh
-hero_kicker: VLM Agents · Post-training · Embodied AI
+hero_kicker: VLM Agents · Post-training · Embodied AI · RSI
 subtitle: 南京大学与<a href='http://www.ia.cas.cn/'>中科院自动化所</a>联合培养博士生 · PRLab
 hero_summary: 我研究如何通过后训练提升视觉语言智能体的推理、工具使用与具身行动能力。
 hero_actions_label: 快速入口
@@ -58,6 +58,10 @@ academic_services:
   <div class="research-area">
     <strong>Embodied AI</strong>
     <span>面向动态环境中的物理交互、操作、导航、具身推理和自主智能体。</span>
+  </div>
+  <div class="research-area">
+    <strong>递归自我改进（RSI）</strong>
+    <span>研究如何让智能体利用反馈与评估，在多轮迭代中持续提升自身能力。</span>
   </div>
 </div>
 
